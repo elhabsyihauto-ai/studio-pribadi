@@ -2,7 +2,8 @@
 
 Aplikasi pribadi pengguna (bukan untuk member) untuk membuat prompt video AI bagi lima akun TikTok-nya (sejak V1.7, 24 Nov 2026), di Gemini Canvas.
 
-## Status (24 Nov 2026)
+## Status (2 Des 2026)
+- **V1.8 (SP18-SP23) SUDAH DI `main` (2 Des 2026, atas perintah pengguna "Ya pindahkan")**, bersama mesin Sugi V6.8 di Sugimation `main`. Uji sebelum pindah: uji 67, uji_judul 17, uji_simpan 19, uji_akun 32, uji_sp23 18, semua lolos. Pemanggil biasa `pemanggil-studio-pribadi.html` sekarang mendapat V1.8. Baris "BELUM di `main`" di bawah sudah usang.
 - **V1.8 (SP23 penyimpanan pribadi seperti Satu Pintu, 24 Nov 2026, atas "Kerjakan") di cabang yang sama, BELUM di `main`; lihat "SP23".**
 - **V1.7 (SP18-SP22, lima akun) di cabang `claude/sugi-studio-satu-pintu-4d8p99`, BELUM di `main`** (24 Nov 2026, atas perintah pengguna "tambah 2 akun (Sugi Studio AI dan Ustad Taysir), ganti wajah Mia, sesuaikan pembagian 5 akun dan bank ide kontennya"). Untuk uji pengguna: tempel `pemanggil-uji-cabang.html` di Canvas (mengambil aplikasi DAN foto figur dari cabang itu lewat `window.SP_CABANG`). Setelah pengguna bilang "pindahkan": gabungkan cabang ke `main` (pemanggil biasa tetap mengambil dari `main`). Rincian di "SP18-SP22". Penomoran temuan berikutnya: **SP24**.
 - **Nama dan usia aktor Sugi Studio AI BELUM diberi pengguna:** sementara "Fikri", 25 tahun (bertanda "nama dan usia sementara" di Bank Figur). Ganti di `FIGUR.sugi` (nama, umur, `en`, `enFoto`, `ATURAN_SAUDARA`, BANK_JUDUL kolab, teks Bank Figur/kolab) setelah pengguna memberi nama.
