@@ -70,7 +70,7 @@ async function keRingkasan(fr) {
     cek(master && /sneakers putih/.test(master.user) && /white sneakers/.test(master.sys), 'SP3 sepatu Fikri ikut (pakaian + konteks)');
     cek(master && !/usia 25|rambut hitam/.test(master.user) && !/25-year-old|wavy black hair/.test(master.sys), 'SP2 pakai foto: usia dan rambut tidak dikirim');
     cek(master && /Nama akun atau channel: Sugi Studio AI/.test(master.user), 'SP4 nama akun Sugi Studio AI terisi');
-    cek(master && /CLOSING CALL TO ACTION[^\n]*choose ONE fitting call to action/.test(master.sys), 'SP5 ajakan bawaan: AI tentukan');
+    cek(master && /CLOSING CALL TO ACTION[^\n]*invite viewers to follow the account/.test(master.sys), 'SP5/SP26 ajakan bawaan akun Fikri: Follow');
     cek(master && /Location: Ruang kerja Sugi Studio/.test(master.sys), 'SP1 konteks lokasi = lokasi akun');
     cek(teks.every(x => /STUDIO PRIBADI/.test(x.sys) || /^You shorten/.test(x.sys)), 'Semua perintah AI teks membawa konteks akun', teks.filter(x => !/STUDIO PRIBADI/.test(x.sys)).map(x => x.sys.slice(0, 60)).join(' | '));
     cek(teks.filter(x => (x.sys.match(/STUDIO PRIBADI - PERSONAL/g) || []).length > 1).length === 0, 'Konteks tidak dobel');

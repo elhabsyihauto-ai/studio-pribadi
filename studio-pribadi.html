@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Studio Pribadi by Suhu Digital V1.8 (24 Nov 2026). SP23 penyimpanan pribadi seperti Satu Pintu: masuk dengan kode pribadi (atau email admin), gambar acuan (Character Sheet, Location Reference) ikut tersimpan per proyek, dan Character Sheet tiap figur serta gambar lokasi tetap disimpan sekali lalu dipakai otomatis di video berikutnya. Sebelumnya V1.7 (24 Nov 2026). SP18 dua akun baru: Sugi Studio AI (pengajar video AI, adik kandung Ustad Taysir) dan Ustad Taysir (pendidikan agama anak, metode Taysir); SP19 wajah baru Mia (hijab abu tua, pakaian boleh berganti); SP20 pembagian 5 akun (Sugi Studio AI, Mia khusus baju, Nara khusus tas & sepatu, Ustad Taysir, Rio pembawa acara geng); SP21 bank judul dan format baru semua akun; SP22 aturan khusus Ustad Taysir (bacaan ayat lip-sync suara asli, tanpa tulisan Arab buatan AI, tidak ikut konten jualan). Sebelumnya V1.6 (18 Nov 2026). SP17 judul konten jadi langkah pertama (bank judul siap pakai per akun + judul baru dari AI), format disarankan dari judul. Sebelumnya V1.5 (18 Nov 2026). SP16 simpan otomatis ke akun (masuk dengan email dan sandi admin Satu Pintu; proyek disimpan di pengguna/{uid}/pribadi, terpisah dari Proyek Saya Satu Pintu) dan halaman Proyek Saya. Sebelumnya V1.4 (17 Nov 2026). SP14 sisipan rekaman layar di scene yang menjelaskan langkahnya; SP15 pengingat lampirkan Character Sheet di Google Flow. Sebelumnya V1.3 (17 Nov 2026). SP10 pakaian Rio sesuai karakter sheet + bawaan per akun; SP11 kembar serasi Rio & Nara; SP12 foto wajah resmi Mia + kardigan dengan celana lebar beige; SP13 atur detail pakaian (opsional). Sebelumnya V1.2 (17 Nov 2026). SP6 foto wajah resmi Nara; SP7 tampilan Nara dari karakter sheet (hijab sifon beige, 5 pakaian); SP8 pakaian tambahan Rio; SP9 Rio dan Nara berpacaran (sopan dan hangat), Mia sahabat, format Konten Rio & Nara. Sebelumnya V1.1 (17 Nov 2026). SP1 figur dan lokasi akun di atas halaman Pembicara/Lokasi + lokasi pilihan ikut ke AI; SP2 foto tanpa usia/rambut; SP3 sepatu tetap; SP4 nama akun otomatis; SP5 pilihan ajakan penutup + jadwal live. Sebelumnya V1.0 (16 Nov 2026). Aplikasi pribadi untuk konten tiga akun TikTok (Rio, Mia, Nara + kolaborasi).
+<!-- Studio Pribadi by Suhu Digital V1.9 (2 Des 2026). SP24-SP29: nama Fikri tetap; Rio ahli AI umum; Fikri cuan dari video AI (monetisasi + affiliate singkat, ajakan follow); suara Fikri dikunci; pembagian Fikri vs Mia; aturan konten cuan. Sebelumnya V1.8 (24 Nov 2026). SP23 penyimpanan pribadi seperti Satu Pintu: masuk dengan kode pribadi (atau email admin), gambar acuan (Character Sheet, Location Reference) ikut tersimpan per proyek, dan Character Sheet tiap figur serta gambar lokasi tetap disimpan sekali lalu dipakai otomatis di video berikutnya. Sebelumnya V1.7 (24 Nov 2026). SP18 dua akun baru: Sugi Studio AI (pengajar video AI, adik kandung Ustad Taysir) dan Ustad Taysir (pendidikan agama anak, metode Taysir); SP19 wajah baru Mia (hijab abu tua, pakaian boleh berganti); SP20 pembagian 5 akun (Sugi Studio AI, Mia khusus baju, Nara khusus tas & sepatu, Ustad Taysir, Rio pembawa acara geng); SP21 bank judul dan format baru semua akun; SP22 aturan khusus Ustad Taysir (bacaan ayat lip-sync suara asli, tanpa tulisan Arab buatan AI, tidak ikut konten jualan). Sebelumnya V1.6 (18 Nov 2026). SP17 judul konten jadi langkah pertama (bank judul siap pakai per akun + judul baru dari AI), format disarankan dari judul. Sebelumnya V1.5 (18 Nov 2026). SP16 simpan otomatis ke akun (masuk dengan email dan sandi admin Satu Pintu; proyek disimpan di pengguna/{uid}/pribadi, terpisah dari Proyek Saya Satu Pintu) dan halaman Proyek Saya. Sebelumnya V1.4 (17 Nov 2026). SP14 sisipan rekaman layar di scene yang menjelaskan langkahnya; SP15 pengingat lampirkan Character Sheet di Google Flow. Sebelumnya V1.3 (17 Nov 2026). SP10 pakaian Rio sesuai karakter sheet + bawaan per akun; SP11 kembar serasi Rio & Nara; SP12 foto wajah resmi Mia + kardigan dengan celana lebar beige; SP13 atur detail pakaian (opsional). Sebelumnya V1.2 (17 Nov 2026). SP6 foto wajah resmi Nara; SP7 tampilan Nara dari karakter sheet (hijab sifon beige, 5 pakaian); SP8 pakaian tambahan Rio; SP9 Rio dan Nara berpacaran (sopan dan hangat), Mia sahabat, format Konten Rio & Nara. Sebelumnya V1.1 (17 Nov 2026). SP1 figur dan lokasi akun di atas halaman Pembicara/Lokasi + lokasi pilihan ikut ke AI; SP2 foto tanpa usia/rambut; SP3 sepatu tetap; SP4 nama akun otomatis; SP5 pilihan ajakan penutup + jadwal live. Sebelumnya V1.0 (16 Nov 2026). Aplikasi pribadi untuk konten tiga akun TikTok (Rio, Mia, Nara + kolaborasi).
      Mesin pembuat prompt diambil langsung dari Sugi Studio (kreator.html dan serba-bisa.html di repo Sugimation, cabang main),
      jadi setiap perbaikan Sugi otomatis ikut. Setiap video berjalan di bingkai sendiri (maks. 3 bersamaan); AI dari bingkai
      dititipkan ke halaman utama lewat pesan (cara yang terbukti di Satu Pintu). -->
@@ -124,7 +124,7 @@ var GEMINI_MODEL = "gemini-3-flash-preview";
 var GEMINI_API = "https://generativelanguage.googleapis.com/v1beta/models/" + GEMINI_MODEL + ":generateContent?key=" + apiKey;
 
 var SP = (function () {
-  var VERSI = "V1.8";
+  var VERSI = "V1.9";
   var MESIN_URL = "https://raw.githubusercontent.com/elhabsyihauto-ai/Sugimation/main/";
   // Foto figur diambil dari cabang yang sama dengan aplikasinya (pemanggil uji cabang mengisi window.SP_CABANG).
   var ASET_URL = "https://raw.githubusercontent.com/elhabsyihauto-ai/studio-pribadi/" + (window.SP_CABANG || "main") + "/";
@@ -134,8 +134,8 @@ var SP = (function () {
   var FIGUR = {
     rio: {
       nama: "Rio", emoji: "🎬", umur: 27, akun: "a1", foto: "figur/rio.jpg", pria: true,
-      ringkas: "Pria 27 tahun · pendiri dan pembawa acara geng",
-      peran: "pendiri dan pembawa acara geng Suhu Digital: kabar AI singkat, di balik layar, dan pola pikir kreator",
+      ringkas: "Pria 27 tahun · pendiri geng, ahli AI umum",
+      peran: "pendiri geng Suhu Digital dan ahli AI secara umum: kabar dan ulasan alat AI, AI untuk kerja dan UMKM, mitos dan fakta AI",
       usiaSuara: "20-an", warnaSuara: "Bulat dan jelas (seperti penyiar)", logat: "Indonesia netral",
       ciri: "usia 27 tahun; rambut hitam pendek, bagian atas sedikit bervolume dan disisir ke samping; senyum lebar yang ramah",
       fisik: "pria Asia Tenggara, wajah agak bulat dengan rahang lembut, mata cokelat tua yang hangat, alis tebal rapi, bayangan janggut tipis",
@@ -190,12 +190,12 @@ var SP = (function () {
       nama: "Fikri", emoji: "🎓", umur: 25, akun: "a4", foto: "figur/sugi.jpg", pria: true, watak: ["Ramah/hangat", "Percaya diri"],
       ringkas: "Pria 25 tahun · pengajar video AI Sugi Studio",
       peran: "pembawa acara akun Sugi Studio AI, mengajar cara membuat video AI dengan santai dan jelas",
-      usiaSuara: "20-an", warnaSuara: "Hangat dan jelas", logat: "Indonesia santai",
+      usiaSuara: "20-an", warnaSuara: "Hangat, suara pria muda", logat: "Indonesia santai gaya Jakarta",
       ciri: "usia 25 tahun; rambut hitam bergelombang agak panjang ke atas; tanpa peci; bakal janggut tipis tanpa kumis tebal; senyum santai",
       fisik: "pria Indonesia muda, kulit sawo matang terang, wajah oval tegas, mata cokelat tua, alis tebal",
       ciriFoto: "tanpa peci; senyum santai",
-      enFoto: "Fikri: the adult man from the user's reference photo (face and age come ONLY from the photo; never describe them); never a peci or cap unless the outfit says so; relaxed smile; warm, confident, easy-going; clear warm voice, casual Indonesian. No earbuds unless the scene needs them",
-      en: "Fikri: fictional 25-year-old Indonesian man, light tan skin, firm oval face, dark-brown eyes, thick eyebrows, longer wavy black hair swept up, light stubble and no thick moustache, never a peci; relaxed smile; warm, confident, easy-going; clear warm voice, casual Indonesian. No earbuds unless the scene needs them",
+      enFoto: "Fikri: the adult man from the user's reference photo (face and age come ONLY from the photo; never describe them); never a peci or cap unless the outfit says so; relaxed smile; warm, confident, easy-going; warm young male voice, casual Jakarta-style Indonesian. No earbuds unless the scene needs them",
+      en: "Fikri: fictional 25-year-old Indonesian man, light tan skin, firm oval face, dark-brown eyes, thick eyebrows, longer wavy black hair swept up, light stubble and no thick moustache, never a peci; relaxed smile; warm, confident, easy-going; warm young male voice, casual Jakarta-style Indonesian. No earbuds unless the scene needs them",
       outfit: [
         { "id": "hoodie", "emoji": "🖤", "label": "Hoodie hitam", "saran": true, "b": {"atasan": "hoodie hitam polos tanpa logo", "bawahan": "celana jogger abu tua", "sepatu": "sneakers putih", "aksesori": ""}, "e": {"atasan": "plain black hoodie with no logo", "bawahan": "dark-grey joggers", "sepatu": "white sneakers", "aksesori": ""}},
         { "id": "kemeja", "emoji": "👕", "label": "Kemeja kasual", "b": {"atasan": "kemeja flanel hijau tua dibiarkan terbuka di atas kaos hitam", "bawahan": "jeans biru tua", "sepatu": "sneakers putih", "aksesori": ""}, "e": {"atasan": "open dark-green flannel shirt over a black T-shirt", "bawahan": "dark-blue jeans", "sepatu": "white sneakers", "aksesori": ""}},
@@ -237,6 +237,10 @@ var SP = (function () {
   // SP18: kakak-adik mirip, jadi pembeda wajib ditulis bila tampil bersama
   var ATURAN_SAUDARA = "Ustad Taysir and Fikri are brothers (Ustad Taysir is the older brother) and look alike, so keep them clearly different in every scene: Ustad Taysir ALWAYS wears a plain black peci, has a thin moustache and a short chin beard, short neat hair, and a koko shirt; Fikri NEVER wears a peci, has longer wavy hair swept up, only light stubble, and his own outfit. Write these differences in each Identity Anchor so their faces never swap.";
   var ATURAN_TAYSIR_KOLAB = "Ustad Taysir only joins family, manners (adab), or wholesome chats: he never takes part in selling, affiliate, product promotion, or income talk; any product talk in this video comes from the others, never from him.";
+  // SP29: aturan konten cuan (akun Fikri dan Mia)
+  var ATURAN_CUAN = "MONEY CONTENT RULES: never promise or show income numbers (never \"sehari 1 juta\" or similar), never use the word \"pasti\" about earning; speak of \"peluang\" (an opportunity); only real proof that the user provided; never teach how to get around monetization rules (reused, unoriginal, or mass-produced content).";
+  // SP27: suara Fikri dikunci (keputusan pengguna 25 Nov 2026)
+  var SUARA_FIKRI = "warm young male voice, casual Jakarta-style Indonesian";
   var ATURAN_PASANGAN = "Rio and Nara are a couple (boyfriend and girlfriend); Mia is their close friend. Rio and Nara's interaction is always polite and warm: they may sit side by side, encourage each other, and joke together, but they never hug, kiss, hold or touch each other romantically, or act intimate; keep a modest distance.";
 
   // ================= LOKASI =================
@@ -263,10 +267,14 @@ var SP = (function () {
   // ================= AKUN DAN FORMAT (SP20) =================
   // id tetap supaya proyek lama tetap terbuka: a1 Rio, a2 Mia, a3 Nara; baru: a4 Sugi Studio AI, a5 Ustad Taysir.
   var AKUN = {
-    a4: { label: "Akun 1 · Sugi Studio AI", nama: "Akun 1", namaAkun: "Sugi Studio AI", emoji: "🎓", figur: ["sugi"], niche: "Edukasi membuat video AI, live jualan kelas video AI dan aplikasi Sugi",
-      nicheEn: "teaching how to make AI videos step by step (the HOW), plus lives that sell an AI video class and the Sugi Studio app",
-      aturan: "Fikri teaches the practical HOW (steps, prompts, fixes). No promises of income or follower numbers. The app may be named \"Sugi Studio\".",
+    a4: { label: "Akun 1 · Sugi Studio AI", nama: "Akun 1", namaAkun: "Sugi Studio AI", emoji: "🎓", figur: ["sugi"], niche: "Cuan dari video AI: cara membuat video AI + peluang monetisasi dan affiliate; live jualan kelas video AI dan aplikasi Sugi",
+      nicheEn: "earning opportunities from AI videos: how to MAKE AI videos step by step, plus the chance to monetize them (TikTok Creator Rewards, YouTube, Facebook Professional mode) and, briefly, affiliate; lives that sell an AI video class and the Sugi Studio app",
+      aturan: "Fikri focuses on MAKING the videos (steps, prompts, fixes) and treats monetization only as an opportunity. Affiliate is mentioned briefly as one option and viewers are pointed to Mia's account for affiliate in depth. Fikri never says on camera that he is an AI or a virtual host (the AI label is set in TikTok's settings). The app may be named \"Sugi Studio\".",
       format: [
+        { id: "monet", emoji: "💸", judul: "Video AI yang bisa dimonetisasi", desc: "Jenis video AI yang berpeluang masuk program monetisasi", mesin: "th", en: "which kinds of AI videos have a real chance in monetization programs (TikTok Creator Rewards, YouTube, Facebook Professional mode) and why: original, useful, made with care" },
+        { id: "syarat", emoji: "📋", judul: "Syarat & kesalahan monetisasi", desc: "Kenapa video AI tidak masuk Creator Rewards, akun kena pelanggaran", mesin: "th", en: "common reasons AI videos fail monetization or get policy violations, and how to make honest, original content instead (never tricks to get around the rules)" },
+        { id: "platform", emoji: "📲", judul: "1 ide, 3 platform", desc: "TikTok, YouTube, Facebook dari satu ide", mesin: "th", en: "turning one AI video idea into versions for TikTok, YouTube, and Facebook" },
+        { id: "affwajah", emoji: "🙈", judul: "Affiliate tanpa tampil wajah", desc: "Video affiliate pakai AI; dalamnya di akun Mia", mesin: "th", layar: true, en: "making an affiliate video with AI without showing your own face (brief; viewers who want affiliate in depth are pointed to Mia's account)" },
         { id: "tutorial", emoji: "📘", judul: "Tutorial 1 menit", desc: "Fikri menjelaskan tiap langkah; layar aplikasi dari rekaman layarmu", mesin: "th", layar: true, en: "a one-minute step-by-step tutorial: Fikri explains each step on camera" },
         { id: "beforeafter", emoji: "🔁", judul: "Sebelum-sesudah", desc: "Prompt biasa vs prompt Sugi, hasilnya dibandingkan", mesin: "th", layar: true, en: "before-vs-after: an ordinary prompt versus a Sugi Studio prompt and the difference in results" },
         { id: "kesalahan", emoji: "🩹", judul: "Bedah kesalahan video AI", desc: "Tangan aneh, wajah berubah, benda hilang + cara memperbaiki", mesin: "th", layar: true, en: "breaking down a common AI video mistake (odd hands, changing face, vanishing object) and how to fix it" },
@@ -279,9 +287,9 @@ var SP = (function () {
         { id: "tanyalive", emoji: "💬", judul: "Jawab pertanyaan penonton live", desc: "Pertanyaan dari live dijawab dalam video", mesin: "th", en: "answering one question a viewer asked during the live" },
         { id: "cerita", emoji: "🎭", judul: "Cerita atau skit bebas", desc: "Ceritakan idemu, AI menyesuaikan", mesin: "serba", en: "a short story or skit" }
       ] },
-    a2: { outfitBawaan: { mia: "blazer" }, label: "Akun 2 · Mia", nama: "Akun 2", namaAkun: "Mia | Cuan Afiliasi AI (@suhudigital123)", emoji: "🛍️", figur: ["mia"], niche: "Keseharian fashionable, khusus baju; live kelas affiliate",
+    a2: { outfitBawaan: { mia: "blazer" }, label: "Akun 2 · Mia", nama: "Akun 2", namaAkun: "Mia | Cuan Afiliasi AI (@suhudigital123)", emoji: "🛍️", figur: ["mia"], niche: "Affiliate secara mendalam + keseharian fashionable, khusus baju; live kelas affiliate",
       nicheEn: "fashionable daily life featuring ONLY clothing (tops, dresses, outerwear, modest wear) as affiliate products, plus lives that teach an affiliate class",
-      aturan: "Mia speaks and explains on camera in EVERY scene. The featured product is ALWAYS clothing, never bags or shoes (that is Nara's account). Mia's face and dark-grey hijab never change; her outfit may change per video and stays identical within this video. No invented sales numbers, income, or testimonials.",
+      aturan: "Mia speaks and explains on camera in EVERY scene. Mia covers affiliate IN DEPTH (choosing products, the yellow basket and showcase, selling strategy). The featured product is ALWAYS clothing, never bags or shoes (that is Nara's account). Mia's face and dark-grey hijab never change; her outfit may change per video and stays identical within this video. No invented sales numbers, income, or testimonials.",
       format: [
         { id: "ootd", emoji: "👗", judul: "Outfit hari ini", desc: "Keseharian Mia memakai baju yang dipromosikan", mesin: "th", outfit: { mia: "baru" }, en: "Mia's fashionable day wearing the featured clothing item, talking to the viewer" },
         { id: "mixmatch", emoji: "🔄", judul: "1 baju 3 gaya", desc: "Satu baju dipadukan untuk beberapa suasana", mesin: "th", outfit: { mia: "baru" }, en: "one clothing item styled for three occasions (explained by Mia; each styling may be its own scene)" },
@@ -320,15 +328,20 @@ var SP = (function () {
         { id: "murid", emoji: "🌱", judul: "Kisah perubahan murid", desc: "Hanya yang nyata dan diizinkan (tulis ceritanya)", mesin: "th", en: "a real student's progress story provided by the user, with permission (never invented)" },
         { id: "jumat", emoji: "🕌", judul: "Renungan Jumat", desc: "Renungan singkat untuk keluarga", mesin: "th", en: "a short Friday reflection for families" }
       ] },
-    a1: { outfitBawaan: { rio: "casual" }, label: "Akun 5 · Rio", nama: "Akun 5", namaAkun: "Rio | Suhu Digital", emoji: "🎬", figur: ["rio"], niche: "Pendiri dan pembawa acara geng: kabar AI singkat, di balik layar, pola pikir kreator, kerja bareng geng (tanpa live)",
-      nicheEn: "the founder and host of a creator crew: short AI news, behind the scenes, the creator mindset (the WHY, not step-by-step tutorials), and collaborations",
-      aturan: "Rio has no live stream. He explains the WHY and the story, not step-by-step tutorials (those belong to the Sugi Studio AI account). When it fits, he points viewers to the Sugi Studio AI live (AI video class) or Mia's live (affiliate class).",
+    a1: { outfitBawaan: { rio: "casual" }, label: "Akun 5 · Rio", nama: "Akun 5", namaAkun: "Rio | Suhu Digital", emoji: "🎬", figur: ["rio"], niche: "Ahli AI umum (di luar video AI): kabar dan ulasan alat AI, AI untuk kerja dan UMKM, mitos dan fakta AI (tanpa live)",
+      nicheEn: "general AI know-how beyond AI video: AI tool news and honest reviews, AI for work and productivity (writing, presentations, spreadsheets, research), AI for small businesses (UMKM), AI myths and facts including safety and AI scams, and tool comparisons",
+      aturan: "Rio is a general AI expert, NOT an AI video teacher: questions about making AI videos are pointed to Fikri and the Sugi Studio AI account. Rio has no live stream. Facts about AI tools must be correct: never invent features, prices, release dates, statistics, or benchmark numbers; when unsure, speak generally. When it fits, he may point viewers to the Sugi Studio AI live (AI video class) or Mia's live (affiliate class).",
       format: [
-        { id: "kabar", emoji: "📰", judul: "Kabar AI singkat", desc: "Satu kabar AI dan artinya bagi kreator", mesin: "th", en: "one short piece of AI news and what it means for creators (no invented facts)" },
-        { id: "balik", emoji: "🎬", judul: "Di balik layar", desc: "Proses kerja geng, rapat, gagal dan berhasil", mesin: "th", en: "behind the scenes of the crew's work" },
-        { id: "pikir", emoji: "🧠", judul: "Pola pikir kreator", desc: "Konsisten, mental, alasan di balik keputusan", mesin: "th", en: "creator mindset: consistency, motivation, the reasons behind decisions" },
+        { id: "kabar", emoji: "📰", judul: "Kabar AI singkat", desc: "Alat atau kabar AI terbaru dan gunanya buat penonton", mesin: "th", en: "one short piece of AI news or a new AI tool and what it means for ordinary viewers (no invented facts)" },
+        { id: "ulasan", emoji: "🔍", judul: "Ulasan alat AI", desc: "Satu alat AI: gunanya, kelebihan, kekurangan", mesin: "th", layar: true, en: "an honest review of one AI tool: what it is for, strengths and limits (no invented features or prices)" },
+        { id: "banding", emoji: "⚖️", judul: "Perbandingan alat AI", desc: "ChatGPT vs Gemini vs Claude untuk satu kebutuhan", mesin: "th", layar: true, en: "comparing AI tools (for example ChatGPT, Gemini, Claude) for one concrete task, fairly and without invented benchmarks" },
+        { id: "kerja", emoji: "💼", judul: "AI untuk kerja", desc: "Menulis, presentasi, Excel, riset lebih cepat", mesin: "th", layar: true, en: "using AI for everyday work and productivity (writing, presentations, spreadsheets, research)" },
+        { id: "umkm", emoji: "🏪", judul: "AI untuk bisnis / UMKM", desc: "Balas chat pelanggan, caption, ide promosi", mesin: "th", layar: true, en: "using AI for a small business (UMKM): replying to customers, captions, promotion ideas" },
+        { id: "aman", emoji: "🛡️", judul: "Keamanan & penipuan AI", desc: "Ciri penipuan pakai AI dan cara melindungi diri", mesin: "th", en: "AI safety and AI-powered scams: the warning signs and how to protect yourself" },
+        { id: "mitos", emoji: "🤔", judul: "Mitos vs fakta AI", desc: "Meluruskan anggapan keliru tentang AI", mesin: "th", en: "AI myths versus facts" },
+        { id: "prompt", emoji: "💡", judul: "Tips prompt sederhana", desc: "Cara bertanya ke AI supaya jawabannya bagus", mesin: "th", layar: true, en: "simple prompting tips that make AI answers much better" },
         { id: "geng", emoji: "🤝", judul: "Kenalan geng", desc: "Mengenalkan akun lain dan live Sugi Studio & Mia", mesin: "th", en: "introducing the other crew accounts and pointing viewers to the Sugi Studio AI live and Mia's live" },
-        { id: "komentar", emoji: "💬", judul: "Jawab komentar", desc: "Menjawab pertanyaan penonton soal dunia kreator", mesin: "th", en: "answering one viewer question about the creator life" },
+        { id: "komentar", emoji: "💬", judul: "Jawab komentar", desc: "Menjawab pertanyaan penonton soal AI", mesin: "th", en: "answering one viewer question about AI" },
         { id: "cerita", emoji: "🎭", judul: "Cerita atau skit bebas", desc: "Ceritakan idemu, AI menyesuaikan", mesin: "serba", en: "a short story or skit" }
       ] },
     kolab: { outfitBawaan: { rio: "kasual", nara: "kasual" }, label: "Kolaborasi", nama: "Kolaborasi", emoji: "🤝", figur: ["rio", "mia", "nara"], niche: "Geng Suhu Digital: Rio & Nara berpacaran, Mia dan Fikri sahabat, Ustad Taysir kakak Fikri",
@@ -440,7 +453,7 @@ var SP = (function () {
   // ---------- Halaman akun (pengaturan video) ----------
   function mulaiPilihan(a, formatId, ide) {
     judulFilter = ""; judulAcak = 0; judulSemua = false; judulGalat = "";
-    pil = { detail: detailKosong(), serasi: false, akun: a, figur: AKUN[a].figur.slice(), format: formatId || "", formatSendiri: "", outfit: {}, foto: {}, lokasi: "", lokasiSendiri: "", ide: ide || "", ajakan: ["ai"], ajakanSendiri: "", jadwalLive: "" };
+    pil = { detail: detailKosong(), serasi: false, akun: a, figur: AKUN[a].figur.slice(), format: formatId || "", formatSendiri: "", outfit: {}, foto: {}, lokasi: "", lokasiSendiri: "", ide: ide || "", ajakan: a === "a4" ? ["follow"] : ["ai"], ajakanSendiri: "", jadwalLive: "" };
     if (formatId && !cariFormat(a, formatId)) { pil.format = "__sendiri"; pil.formatSendiri = formatId; }
     URUT_FIGUR.forEach(function (id) {
       var o = FIGUR[id].outfit.filter(function (x) { return x.saran; })[0];
@@ -453,6 +466,11 @@ var SP = (function () {
   // ================= SP17: BANK JUDUL KONTEN (siap pakai, per akun; f = format yang disarankan) =================
   var BANK_JUDUL = {
     a4: [
+      ["3 jenis video AI yang paling gampang dimonetisasi", "monet"], ["Video AI seperti apa yang berpeluang dibayar platform?", "monet"], ["Konten AI orisinal vs asal jadi: mana yang dilirik platform", "monet"],
+      ["Kenapa video AI kamu nggak masuk Creator Rewards", "syarat"], ["Kesalahan yang bikin akun AI kena pelanggaran", "syarat"], ["Syarat monetisasi yang sering dilupakan kreator AI", "syarat"],
+      ["1 ide, 3 platform: TikTok, YouTube, Facebook", "platform"], ["Satu video AI, tiga ukuran untuk tiga platform", "platform"],
+      ["Bikin video affiliate pakai AI tanpa tampil wajah", "affwajah"], ["Jualan affiliate tanpa kamera: peluangnya dengan video AI", "affwajah"],
+      ["Dari prompt sampai upload, 10 menit pakai Sugi", "tutorial"], ["3 tanda video AI kamu kelihatan palsu", "kesalahan"],
       ["Bikin video bicara dari 1 foto dalam 1 menit", "tutorial"], ["Cara bikin video AI pertamamu dari nol", "tutorial"], ["Cara bikin karakter AI yang wajahnya konsisten", "tutorial"],
       ["Cara bikin video AI 9:16 untuk TikTok", "tutorial"], ["Cara bikin suara AI yang terdengar natural", "tutorial"], ["Cara bikin video iklan produk pakai AI", "tutorial"],
       ["Cara pakai gambar awal supaya video AI rapi", "tutorial"], ["Cara bikin video AI lip-sync yang pas", "tutorial"], ["Cara edit hasil video AI di HP", "tutorial"],
@@ -477,7 +495,7 @@ var SP = (function () {
       ["Cara memilih baju affiliate yang laris", "ilmu"], ["Cara menata etalase baju supaya gampang dibeli", "ilmu"], ["Cara membaca komisi supaya tidak salah pilih", "ilmu"],
       ["Cara menjawab komentar soal ukuran baju", "ilmu"], ["Cara menulis caption baju yang menjual", "ilmu"], ["Strategi satu baju banyak video", "ilmu"],
       ["Bedah iklan baju AI: kenapa video ini menarik?", "iklan"], ["Contoh iklan gamis pakai video AI lalu dibedah", "iklan"], ["Bedah hook iklan fashion 3 detik pertama", "iklan"],
-      ["Mitos: affiliate baju harus punya banyak followers", "mitos"], ["Mitos: harus beli baju dulu sebelum promosi", "mitos"], ["Fakta atau mitos: baju murah pasti laris", "mitos"],
+      ["Mitos: affiliate baju harus punya banyak followers", "mitos"], ["Mitos: harus beli baju dulu sebelum promosi", "mitos"], ["Fakta atau mitos: baju murah selalu laris?", "mitos"],
       ["Affiliate baju dari nol: hari pertama Mia", "studi"], ["Yang Mia ubah setelah seminggu posting baju", "studi"], ["Uji coba 3 gaya video untuk baju yang sama", "studi"],
       ["Malam ini live kelas affiliate: bawa pertanyaanmu", "jadwal"], ["Live kelas affiliate minggu ini: materinya apa?", "jadwal"],
       ["Waktu Mia salah ukuran baju", "cerita"], ["Drama keranjang kuning yang terlupa", "cerita"]
@@ -506,12 +524,17 @@ var SP = (function () {
       ["Renungan Jumat: syukur dalam keluarga", "jumat"], ["Renungan Jumat: sabar mendidik anak", "jumat"], ["Renungan Jumat: rumah yang tenang", "jumat"]
     ],
     a1: [
-      ["Kabar AI minggu ini: apa artinya untuk kreator?", "kabar"], ["Alat AI baru muncul lagi: perlu panik?", "kabar"], ["Kabar AI singkat: video makin mudah dibuat", "kabar"], ["Satu kabar AI yang wajib kreator tahu", "kabar"],
-      ["Di balik layar: rapat konten geng Suhu Digital", "balik"], ["Di balik layar: video yang gagal sebelum yang berhasil", "balik"], ["Di balik layar: satu hari membuat konten", "balik"], ["Di balik layar: menyiapkan live Sugi Studio", "balik"],
-      ["Kenapa aku tidak berhenti walau video sepi", "pikir"], ["Konsisten itu bukan soal semangat", "pikir"], ["Jangan bandingkan hari pertamamu dengan tahun kelima orang lain", "pikir"], ["Kenapa aku memilih AI untuk berkarya", "pikir"], ["Kreator yang bertahan itu yang mau belajar", "pikir"],
-      ["Kenalan geng: siapa saja di balik Suhu Digital", "geng"], ["Mau belajar bikin video AI? Tonton live Sugi Studio", "geng"], ["Mau belajar affiliate? Mampir ke live Mia", "geng"], ["Lima akun, satu geng: kenapa kami berbagi niche", "geng"],
-      ["Ditanya: mulai jadi kreator dari mana?", "komentar"], ["Ditanya: bagaimana kalau kehabisan ide?", "komentar"], ["Ditanya: perlu alat mahal untuk mulai?", "komentar"],
-      ["Hari pertama aku jadi kreator", "cerita"], ["Waktu Rio salah kirim prompt ke grup", "cerita"]
+      ["Alat AI baru minggu ini dan gunanya buat kamu", "kabar"], ["Satu kabar AI yang perlu kamu tahu minggu ini", "kabar"], ["Fitur AI baru di HP-mu yang jarang dipakai", "kabar"],
+      ["Ulasan jujur: alat AI untuk merangkum dokumen", "ulasan"], ["Alat AI gratis yang benar-benar berguna", "ulasan"], ["Kelebihan dan kekurangan asisten AI di HP", "ulasan"],
+      ["ChatGPT vs Gemini vs Claude untuk kerja kantoran", "banding"], ["AI mana yang paling enak untuk menulis?", "banding"], ["Pilih AI untuk riset: begini bedanya", "banding"],
+      ["Bikin presentasi 10 menit pakai AI", "kerja"], ["Rapikan Excel berantakan dengan bantuan AI", "kerja"], ["Tulis email kerja lebih cepat pakai AI", "kerja"], ["Riset materi kerja dengan AI tanpa salah info", "kerja"],
+      ["AI untuk balas chat pelanggan UMKM", "umkm"], ["Bikin caption jualan pakai AI dalam 1 menit", "umkm"], ["Ide promosi warung pakai AI", "umkm"],
+      ["Penipuan pakai AI yang lagi marak, begini cirinya", "aman"], ["Suara keluarga ditiru AI? Ini cara mengeceknya", "aman"], ["Jangan masukkan data ini ke AI", "aman"],
+      ["Mitos AI: apakah AI bakal ambil pekerjaanmu?", "mitos"], ["Benarkah jawaban AI selalu benar?", "mitos"], ["Mitos: pakai AI itu curang", "mitos"],
+      ["Prompt sederhana yang bikin jawaban AI jauh lebih bagus", "prompt"], ["Cara bertanya ke AI supaya tidak jawab asal", "prompt"], ["Satu kalimat tambahan yang bikin AI lebih pintar", "prompt"],
+      ["Kenalan geng: siapa saja di balik Suhu Digital", "geng"], ["Mau belajar bikin video AI? Tonton live Sugi Studio", "geng"], ["Mau belajar affiliate? Mampir ke live Mia", "geng"],
+      ["Ditanya: AI apa yang cocok untuk pemula?", "komentar"], ["Ditanya: aman tidak pakai AI untuk kerja?", "komentar"], ["Ditanya: AI berbayar perlu atau tidak?", "komentar"],
+      ["Waktu Rio terlalu percaya jawaban AI", "cerita"], ["Rio mengajari ibunya pakai AI", "cerita"]
     ],
     kolab: [
       ["Rio dan Nara bikin konten bareng di akhir pekan", "pasangan"], ["Nara menantang Rio memilih tas untuk acara", "pasangan"], ["Rio bantu Nara bikin video review sepatu", "pasangan"],
@@ -526,11 +549,11 @@ var SP = (function () {
   };
   // SP17: format yang disarankan dari kata-kata di judul yang ditulis sendiri
   var SARAN_FORMAT = {
-    a4: [["kesalahan", /kesalahan|\bsalah\b|kenapa|aneh|penyebab|perbaiki|hilang|berubah/i], ["beforeafter", /\bvs\b|before|after|sebelum.*sesudah|bandingkan|beda(nya)?/i], ["gaya3", /3 gaya|tiga gaya|1 ide/i], ["karya", /karya|member/i], ["tantangan", /tantangan|tema minggu/i], ["flow", /\bflow\b|frame terakhir|buat ulang/i], ["jadwal", /\blive\b.*(malam|jadwal|kelas)|jadwal/i], ["fitur", /fitur/i], ["tanyalive", /ditanya|pertanyaan|\btanya\b/i], ["cerita", /cerita|kisah|skit|drama|pura-pura/i], ["tutorial", /cara|langkah|tutorial|bikin|membuat|ubah/i]],
+    a4: [["syarat", /creator rewards|monetisasi.*(syarat|gagal|tidak|nggak)|pelanggaran|syarat/i], ["monet", /monetisasi|dimonetisasi|dibayar|cuan|penghasilan|peluang/i], ["platform", /platform|youtube|facebook/i], ["affwajah", /affiliate|afiliasi|tanpa (tampil )?wajah|tanpa kamera/i], ["kesalahan", /kesalahan|\bsalah\b|kenapa|aneh|penyebab|perbaiki|hilang|berubah/i], ["beforeafter", /\bvs\b|before|after|sebelum.*sesudah|bandingkan|beda(nya)?/i], ["gaya3", /3 gaya|tiga gaya|1 ide/i], ["karya", /karya|member/i], ["tantangan", /tantangan|tema minggu/i], ["flow", /\bflow\b|frame terakhir|buat ulang/i], ["jadwal", /\blive\b.*(malam|jadwal|kelas)|jadwal/i], ["fitur", /fitur/i], ["tanyalive", /ditanya|pertanyaan|\btanya\b/i], ["cerita", /cerita|kisah|skit|drama|pura-pura/i], ["tutorial", /cara|langkah|tutorial|bikin|membuat|ubah/i]],
     a2: [["mixmatch", /\b3 gaya|tiga gaya|mix|padu|1 (baju|kemeja|blazer|rok|cardigan)/i], ["review", /review|ulasan|kelebihan|kekurangan|bahan|ukuran/i], ["mitos", /mitos|fakta|benarkah/i], ["iklan", /iklan|bedah|contoh/i], ["studi", /dari nol|perjalanan|studi|pelajaran|hari pertama|uji coba|seminggu/i], ["jadwal", /\blive\b|jadwal|kelas/i], ["cerita", /cerita|skit|drama/i], ["ilmu", /komisi|etalase|riset|strategi|caption|hashtag|memilih|pilih/i], ["ootd", /./]],
     a3: [["rawat", /rawat|bersih|simpan|awet|bau/i], ["unboxing", /unboxing|buka paket/i], ["review", /review|ulasan|kelebihan|kekurangan|muat|nyaman/i], ["satu", /\b1 (tas|sepatu)|satu (tas|sepatu)|segala acara|\d+ acara/i], ["pilih", /cara memilih|pilih|ukuran/i], ["cerita", /cerita|skit|isi tas/i], ["padu", /./]],
     a5: [["jumat", /jumat|renungan/i], ["salahbaca", /kesalahan baca|keliru|tertukar|salah baca/i], ["taysir", /taysir|huruf|hukum|makhraj|tajwid|\bmad\b/i], ["doa", /\bdoa\b/i], ["kisah", /kisah teladan|teladan/i], ["murid", /murid/i], ["jadwal", /\blive\b|jadwal/i], ["tanyaortu", /ditanya|pertanyaan|\btanya\b/i], ["ortu", /anak susah|gawai|menegur|membiasakan|orang tua/i], ["adab", /./]],
-    a1: [["kabar", /kabar|berita|baru muncul|update/i], ["balik", /di balik layar|behind/i], ["geng", /geng|kenalan|live sugi|live mia|lima akun/i], ["komentar", /ditanya|pertanyaan|komentar|\btanya\b/i], ["cerita", /cerita|kisah|skit|drama/i], ["pikir", /./]],
+    a1: [["aman", /tipu|penipuan|aman|keamanan|data pribadi|ditiru/i], ["banding", /\bvs\b|bandingkan|mana yang|pilih ai/i], ["umkm", /umkm|warung|pelanggan|jualan|caption|toko|promosi/i], ["kerja", /kerja|kantor|presentasi|excel|email|riset/i], ["mitos", /mitos|fakta|benarkah/i], ["prompt", /prompt|bertanya|cara tanya/i], ["ulasan", /ulasan|review|kelebihan|kekurangan|gratis/i], ["kabar", /kabar|berita|baru|update|fitur/i], ["geng", /geng|kenalan|live sugi|live mia/i], ["komentar", /ditanya|pertanyaan|komentar|\btanya\b/i], ["cerita", /cerita|kisah|skit|drama/i], ["kabar", /./]],
     kolab: [["skit", /skit|lucu|drama/i], ["kakakadik", /kakak|adik|ustad|ustaz/i], ["tanya", /tantang|tebak|kuis|menguji/i], ["diskusi", /rapat|diskusi|rencana|jadwal/i], ["obrolan", /ngobrol|obrolan/i], ["pasangan", /rio.*nara|nara.*rio|kencan|berdua/i]]
   };
   function saranFormat(a, judul) {
@@ -568,7 +591,7 @@ var SP = (function () {
     h += '<p class="catatan">Ketuk judul untuk memakainya. Format yang paling cocok ditandai ⭐ Disarankan di langkah berikutnya, dan tetap bisa diganti.</p>';
     return h;
   }
-  var SINGKAT = { tutorial: "Tutorial", tips: "Tips", beforeafter: "Before-after", kesalahan: "Bedah kesalahan", alatbaru: "Alat baru", komentar: "Komentar", cerita: "Cerita", gaya3: "1 ide 3 gaya", karya: "Karya member", tantangan: "Tantangan", flow: "Tips Flow", jadwal: "Teaser live", fitur: "Fitur Sugi", tanyalive: "Tanya live", ootd: "Outfit", mixmatch: "Mix & match", review: "Review", ilmu: "Ilmu", iklan: "Bedah iklan", mitos: "Mitos", studi: "Studi kasus", padu: "Padu padan", unboxing: "Unboxing", pilih: "Cara memilih", satu: "1 untuk banyak acara", rawat: "Perawatan", adab: "Adab", doa: "Doa", kisah: "Kisah teladan", ortu: "Tips orang tua", taysir: "Metode Taysir", salahbaca: "Salah baca", tanyaortu: "Tanya-jawab", murid: "Kisah murid", jumat: "Renungan", kabar: "Kabar AI", balik: "Di balik layar", pikir: "Pola pikir", geng: "Kenalan geng", pasangan: "Rio & Nara", kakakadik: "Kakak-adik", obrolan: "Obrolan", tanya: "Tantangan", diskusi: "Diskusi", skit: "Skit" };
+  var SINGKAT = { tutorial: "Tutorial", tips: "Tips", beforeafter: "Before-after", kesalahan: "Bedah kesalahan", alatbaru: "Alat baru", komentar: "Komentar", cerita: "Cerita", gaya3: "1 ide 3 gaya", karya: "Karya member", tantangan: "Tantangan", flow: "Tips Flow", jadwal: "Teaser live", fitur: "Fitur Sugi", tanyalive: "Tanya live", ootd: "Outfit", mixmatch: "Mix & match", review: "Review", ilmu: "Ilmu", iklan: "Bedah iklan", mitos: "Mitos", studi: "Studi kasus", padu: "Padu padan", unboxing: "Unboxing", pilih: "Cara memilih", satu: "1 untuk banyak acara", rawat: "Perawatan", adab: "Adab", doa: "Doa", kisah: "Kisah teladan", ortu: "Tips orang tua", taysir: "Metode Taysir", salahbaca: "Salah baca", tanyaortu: "Tanya-jawab", murid: "Kisah murid", jumat: "Renungan", kabar: "Kabar AI", ulasan: "Ulasan alat", banding: "Perbandingan", kerja: "AI untuk kerja", umkm: "AI untuk UMKM", aman: "Keamanan", prompt: "Tips prompt", monet: "Monetisasi", syarat: "Syarat monetisasi", platform: "3 platform", affwajah: "Affiliate tanpa wajah", balik: "Di balik layar", pikir: "Pola pikir", geng: "Kenalan geng", pasangan: "Rio & Nara", kakakadik: "Kakak-adik", obrolan: "Obrolan", tanya: "Tantangan", diskusi: "Diskusi", skit: "Skit" };
   function singkat(f) { return SINGKAT[f.id] || f.judul.split(" ")[0]; }
   function pakaiJudul(i) {
     simpanIde();
@@ -772,7 +795,7 @@ var SP = (function () {
       var F = FIGUR[id], f = fotoResmi[id];
       h += '<div class="kotak"><h3>' + F.emoji + ' ' + F.nama + ' <span class="tag">' + esc(AKUN[F.akun].nama) + '</span></h3>';
       h += f ? '<img class="bank-foto" src="' + f.url + '" alt="' + F.nama + '">' : '<p class="catatan">Foto wajah resmi belum ada.</p>';
-      h += '<ul class="rapi"><li><b>Usia:</b> ' + F.umur + ' tahun' + (F.id === "sugi" ? ' <span class="tag">nama dan usia sementara</span>' : '') + '</li><li><b>Peran:</b> ' + esc(F.peran) + '</li><li><b>Ciri tetap:</b> ' + esc(F.ciri) + '</li><li><b>Wajah (tanpa foto):</b> ' + esc(F.fisik) + '</li><li><b>Suara:</b> ' + esc(F.usiaSuara + ", " + F.warnaSuara.toLowerCase() + ", logat " + F.logat) + '</li></ul>';
+      h += '<ul class="rapi"><li><b>Usia:</b> ' + F.umur + ' tahun' + (F.id === "sugi" ? ' <span class="tag">usia sementara</span>' : '') + '</li><li><b>Peran:</b> ' + esc(F.peran) + '</li><li><b>Ciri tetap:</b> ' + esc(F.ciri) + '</li><li><b>Wajah (tanpa foto):</b> ' + esc(F.fisik) + '</li><li><b>Suara:</b> ' + esc(F.usiaSuara + ", " + F.warnaSuara.toLowerCase() + ", logat " + F.logat) + '</li></ul>';
       h += '<div class="label">Pakaian</div><ul class="rapi">' + F.outfit.map(function (o) { return '<li>' + o.emoji + ' <b>' + esc(o.label) + ':</b> ' + esc(o.teks) + '</li>'; }).join("") + '</ul>';
       h += '<div class="label">Ruang kerja</div><p class="catatan" style="margin-top:0">' + esc(RUANG[id].teks) + '</p>';
       var simpan = Object.keys(asetFigur).filter(function (k) { return k.indexOf(id + "_") === 0; });
@@ -1096,6 +1119,8 @@ var SP = (function () {
       "- Location: @@LOKASI@@\n" +
       "- CLOSING CALL TO ACTION (required by the user; spoken by the host in the FINAL scene, never replaced by a series closing or quiz; Quality Control must quote it): " + teksAjakan() + ". Never say the account name aloud.\n" +
       (A.aturan ? "- " + A.aturan + "\n" : "") +
+      ((pil.akun === "a4" || pil.akun === "a2" || (pil.akun === "kolab" && (pil.figur.indexOf("sugi") >= 0 || pil.figur.indexOf("mia") >= 0))) ? "- " + ATURAN_CUAN + "\n" : "") +
+      (pil.figur.indexOf("sugi") >= 0 ? "- VOICE LOCK FIKRI: in Master Voice write Fikri's voice EXACTLY as \"" + SUARA_FIKRI + "\" (no other voice adjectives such as bright, husky, or deep); the same voice in every scene and every project.\n" : "") +
       (pil.figur.indexOf("rio") >= 0 && pil.figur.indexOf("nara") >= 0 ? "- RELATIONSHIP: " + ATURAN_PASANGAN + "\n" : "") +
       (pil.figur.indexOf("sugi") >= 0 && pil.figur.indexOf("taysir") >= 0 ? "- BROTHERS: " + ATURAN_SAUDARA + "\n" : "") +
       (pil.akun === "kolab" && pil.figur.indexOf("taysir") >= 0 ? "- USTAD TAYSIR: " + ATURAN_TAYSIR_KOLAB + "\n" : "") +
@@ -1105,7 +1130,7 @@ var SP = (function () {
       (pil.akun === "a5" ? "- Speech in polite, gentle Indonesian (santun). No background music inside the clips (the user adds any audio in CapCut)." : "- Speech in casual Indonesian. No background music inside the clips (the user adds music in CapCut).");
     return {
       mesin: mesin, tema: fm.mesin === "podcast" ? "podcast" : "th", cabang: fm.judul, figur: figur, pemeran: pemeran, lokasi: lok.teks, ide: (pil.ide || "").trim(),
-      label: A.label, konteks: konteks, lokasiTeks: lok.teks, lokasiNama: lok.nama, namaAkun: namaAkunPilihan(), lokasiKunci: kunciLokasi(pil.lokasi),
+      label: A.label, konteks: konteks, suaraKunci: pil.figur.indexOf("sugi") >= 0 ? [{ nama: "Fikri", teks: "casual Jakarta-style Indonesian in his own warm young male voice" }] : [], lokasiTeks: lok.teks, lokasiNama: lok.nama, namaAkun: namaAkunPilihan(), lokasiKunci: kunciLokasi(pil.lokasi),
       simpan: { detail: pil.detail, serasi: pil.serasi, akun: pil.akun, figur: pil.figur.slice(), format: pil.format, formatSendiri: pil.formatSendiri, outfit: pil.outfit, lokasi: pil.lokasi, lokasiSendiri: pil.lokasiSendiri, foto: pil.foto, ajakan: pil.ajakan, ajakanSendiri: pil.ajakanSendiri, jadwalLive: pil.jadwalLive }
     };
   }
@@ -1440,6 +1465,18 @@ var SP = (function () {
       if (C.mesin === "serba") { if (C.ide) selections[1] = C.ide; openStep1("story"); }
       else { selections.temaRek = { id: C.tema || "th", cabang: C.cabang || "" }; if (C.ide) selections[1] = C.ide; openStep1("pemeran"); }
     };
+    // SP27: suara Fikri dikunci: kalimat suara di Prompt Video selalu sama, tanpa kata sifat suara lain
+    function kunciSuara(t) {
+      t = String(t || "");
+      (C.suaraKunci || []).forEach(function (k) {
+        var e = k.nama.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+        t = t.replace(new RegExp("speaking [^:\"\\n]*?\\b" + e + "'s own natural voice(?: \\([^)\\n]*\\))?", "g"), "speaking " + k.teks);
+        t = t.split("speaking " + k.teks).map(function (x, i) { return i ? x.replace(/^([^:"\n]*?),\s*like talking to one friend/, "$1") : x; }).join("speaking " + k.teks);
+      });
+      return t;
+    }
+    window.__spKunciSuara = kunciSuara;
+    if (typeof kFixVoice === "function" && (C.suaraKunci || []).length) kFixVoice = (function (o) { return function (t) { return kunciSuara(o.apply(this, arguments)); }; })(kFixVoice);
     window.__spSiap = true;
   }
 

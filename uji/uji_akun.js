@@ -40,7 +40,7 @@ const { pw, halaman, cek, ringkas, bingkai } = require('./alat');
   cek(await page.locator('input.sp-detail[data-f="sugi"][data-k="hijab"]').count() === 0 && await page.locator('.chip:has-text("Ikut kelas video AI")').count() === 1, 'SP18 Fikri: tanpa kolom hijab, ajakan kelas video AI');
   await page.click('.pilih:has-text("Sebelum-sesudah")');
   k = await page.evaluate(() => SP._uji.konfig());
-  cek(k.figur[0].nama === 'Fikri' && /SCREEN RULE/.test(k.konteks) && /No promises of income/.test(k.konteks), 'SP20 Sugi Studio AI: Fikri, rekaman layar, tanpa janji penghasilan');
+  cek(k.figur[0].nama === 'Fikri' && /SCREEN RULE/.test(k.konteks) && /never promise or show income numbers/.test(k.konteks), 'SP20 Sugi Studio AI: Fikri, rekaman layar, tanpa janji penghasilan');
   cek(!/earbuds/i.test(k.figur[0].pakaian) && /No earbuds unless/.test(k.figur[0].en) && !/logo/.test(k.figur[0].pakaian.replace('tanpa logo', '')), 'SP18 hoodie tanpa logo dan tanpa earbuds tetap');
 
   // ===== Mia (wajah baru, khusus baju) =====
@@ -88,7 +88,7 @@ const { pw, halaman, cek, ringkas, bingkai } = require('./alat');
   // bank figur
   await page.evaluate(() => SP.buka('bank'));
   const isiBank = await page.innerText('#sp-isi');
-  cek(/Fikri/.test(isiBank) && /Ustad Taysir/.test(isiBank) && /nama dan usia sementara/.test(isiBank) && /adik kandung Ustad Taysir/.test(isiBank), 'SP18 Bank Figur: Fikri (nama sementara) dan Ustad Taysir');
+  cek(/Fikri/.test(isiBank) && /Ustad Taysir/.test(isiBank) && /usia sementara/.test(isiBank) && !/nama dan usia sementara/.test(isiBank) && /adik kandung Ustad Taysir/.test(isiBank), 'SP18 Bank Figur: Fikri (usia sementara) dan Ustad Taysir');
   cek(!(await page.evaluate(() => document.body.innerText)).includes('undefined'), 'Bank Figur tanpa teks rusak');
   cek(!log.some(x => /PAGEERROR/.test(x)), 'Tanpa galat halaman', log.filter(x => /PAGEERROR/.test(x)).join(' | '));
   await page.evaluate(() => SP.buka('beranda'));
