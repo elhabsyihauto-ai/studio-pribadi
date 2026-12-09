@@ -2,7 +2,8 @@
 
 Aplikasi pribadi pengguna (bukan untuk member) untuk membuat prompt video AI bagi lima akun TikTok-nya (sejak V1.7, 24 Nov 2026), di Gemini Canvas.
 
-## Status (2 Des 2026)
+## Status (9 Des 2026)
+- **V1.9 (SP18-SP29) SUDAH DI `main` (9 Des 2026, atas perintah pengguna "Pindahkan sekarang")**, bersama mesin Sugi V7.0 di Sugimation `main` (kunci suara Fikri SP27 sekarang berlaku penuh). Uji sebelum pindah: 67/17/19/32/18/19 lolos. Baris "BELUM di `main`" di bawah sudah usang.
 - **V1.9 (SP24-SP29, 2 Des 2026, atas perintah pengguna "pindahkan isinya ke CLAUDE.md studio-pribadi sebagai SP24 dan seterusnya, lalu kerjakan") di cabang `claude/sugi-studio-satu-pintu-4d8p99`, BELUM di `main`; lihat "SP24-SP29". Uji pengguna lewat `pemanggil-uji-cabang.html`. Penomoran temuan berikutnya: SP30.** Catatan: kunci suara Fikri (SP27) paling rapi dengan mesin Sugi V7.0 (cabang kerja Sugimation, belum di `main`): mesin V6.8 di `main` membiarkan kalimat suara yang ditulis AI sendiri, jadi baru sepenuhnya berlaku setelah Sugi V7.0 dipindah ke `main`.
 - **V1.8 (SP18-SP23) SUDAH DI `main` (2 Des 2026, atas perintah pengguna "Ya pindahkan")**, bersama mesin Sugi V6.8 di Sugimation `main`. Uji sebelum pindah: uji 67, uji_judul 17, uji_simpan 19, uji_akun 32, uji_sp23 18, semua lolos. Pemanggil biasa `pemanggil-studio-pribadi.html` sekarang mendapat V1.8. Baris "BELUM di `main`" di bawah sudah usang.
 - **V1.8 (SP23 penyimpanan pribadi seperti Satu Pintu, 24 Nov 2026, atas "Kerjakan") di cabang yang sama, BELUM di `main`; lihat "SP23".**
